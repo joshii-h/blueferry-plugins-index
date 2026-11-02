@@ -81,6 +81,21 @@
       "screenshot": "",
       "min_blueferry": "0.8.1",
       "api_version": 1
+    },
+    {
+      "id": "io.weirdware.blueferry.airpods",
+      "name": "AirPods",
+      "description": "Battery levels of your own AirPods and Beats (left, right, case) on the phone card, read passively from what they broadcast.",
+      "repo": "https://github.com/joshii-h/blueferry-plugin-airpods",
+      "ref": "v0.1.0",
+      "capabilities": [
+        "card"
+      ],
+      "icon": "audio-headphones",
+      "emoji": "",
+      "screenshot": "",
+      "min_blueferry": "0.8.1",
+      "api_version": 1
     }
   ]
 }
