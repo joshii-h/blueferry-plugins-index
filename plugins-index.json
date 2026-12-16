@@ -96,6 +96,21 @@
       "screenshot": "",
       "min_blueferry": "0.8.1",
       "api_version": 1
+    },
+    {
+      "id": "io.weirdware.blueferry.watch",
+      "name": "Apple Watch",
+      "description": "Battery level of an Apple Watch paired with this computer on the phone card, from its Bluetooth Hands-Free battery indicator (needs oFono).",
+      "repo": "https://github.com/joshii-h/blueferry-plugin-watch",
+      "ref": "v0.1.0",
+      "capabilities": [
+        "card"
+      ],
+      "icon": "preferences-system-time",
+      "emoji": "",
+      "screenshot": "",
+      "min_blueferry": "0.8.1",
+      "api_version": 1
     }
   ]
 }
