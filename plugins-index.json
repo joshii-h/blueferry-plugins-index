@@ -111,6 +111,21 @@
       "screenshot": "",
       "min_blueferry": "0.8.1",
       "api_version": 1
+    },
+    {
+      "id": "io.weirdware.blueferry.iphonecharging",
+      "name": "iPhone charging",
+      "description": "Whether your own iPhone is charging, fully charged or only plugged in, on the phone card; read from the linked iPhone over the cable or Wi-Fi.",
+      "repo": "https://github.com/joshii-h/blueferry-plugin-iphone-charging",
+      "ref": "v0.1.0",
+      "capabilities": [
+        "card"
+      ],
+      "icon": "battery-good-charging",
+      "emoji": "",
+      "screenshot": "",
+      "min_blueferry": "0.8.1",
+      "api_version": 1
     }
   ]
 }

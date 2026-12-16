@@ -22,6 +22,7 @@ It is not part of BlueFerry itself.
 | [LocalSend](https://github.com/joshii-h/blueferry-plugin-localsend) | Send and receive files and texts with LocalSend devices right from the phone card, without the LocalSend app. | `v0.4.1` |
 | [AirPods](https://github.com/joshii-h/blueferry-plugin-airpods) | Battery levels of your own AirPods and Beats (left, right, case) on the phone card, read passively from what they broadcast. | `v0.1.1` |
 | [Apple Watch](https://github.com/joshii-h/blueferry-plugin-watch) | Battery level of an Apple Watch paired with this computer on the phone card, from its Bluetooth Hands-Free battery indicator (needs oFono). Optionally the exact level and charging state through the linked iPhone, by cable or Wi-Fi. | `v0.1.0` |
+| [iPhone charging](https://github.com/joshii-h/blueferry-plugin-iphone-charging) | Whether your own iPhone is charging, fully charged or only plugged in, on the phone card; read from the linked iPhone over the cable or Wi-Fi. | `v0.1.0` |
 
 `plugins-index.json` is the source of this table.
 
