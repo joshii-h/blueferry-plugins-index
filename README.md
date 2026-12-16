@@ -39,9 +39,8 @@ entry to `plugins-index.json` and a row to the table above.
   computer.
 - `description` is one plain sentence; `capabilities` matches the manifest.
 
-Before merging I install the plugin once and read what it runs. A listing is
-not a security review: plugins run with the user's permissions, and BlueFerry
-shows source, tag, commit and command before every install.
+A listing is not a security review: plugins run with the user's permissions,
+and BlueFerry shows source, tag, commit and command before every install.
 
 For writing plugins, see
 [blueferry-plugin-kit](https://github.com/joshii-h/blueferry-plugin-kit)
