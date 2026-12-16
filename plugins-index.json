@@ -102,7 +102,7 @@
       "name": "Apple Watch",
       "description": "Battery level of an Apple Watch paired with this computer on the phone card, from its Bluetooth Hands-Free battery indicator (needs oFono). Optionally the exact level and charging state through the linked iPhone, by cable or Wi-Fi.",
       "repo": "https://github.com/joshii-h/blueferry-plugin-watch",
-      "ref": "v0.2.1",
+      "ref": "v0.2.2",
       "capabilities": [
         "card"
       ],
