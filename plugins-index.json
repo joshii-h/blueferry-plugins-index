@@ -115,9 +115,9 @@
     {
       "id": "io.weirdware.blueferry.iphonecharging",
       "name": "iPhone charging",
-      "description": "Whether your own iPhone is charging, fully charged or only plugged in, on the phone card; read from the linked iPhone over the cable or Wi-Fi.",
+      "description": "Your own iPhone's exact battery level and whether it is charging, fully charged or only plugged in, on the phone card; read from the linked iPhone over the cable or Wi-Fi.",
       "repo": "https://github.com/joshii-h/blueferry-plugin-iphone-charging",
-      "ref": "v0.1.0",
+      "ref": "v0.2.0",
       "capabilities": [
         "card"
       ],
